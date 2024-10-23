@@ -1,5 +1,3 @@
-Welcome to the FMHY-SafeGuard wiki!
-
 * [Change log](https://github.com/kenhendricks00/FMHY-SafeGuard/releases)
 * [Privacy policy](https://github.com/kenhendricks00/FMHY-SafeGuard/wiki/Privacy-policy)
 * Install from:
