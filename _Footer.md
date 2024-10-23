@@ -1,0 +1,1 @@
+FMHY SafeGuard - An extension that detects starred, safe, unsafe or potentially unsafe sites using the FMHY Filterlist. 
