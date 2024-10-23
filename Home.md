@@ -1,3 +1,8 @@
 Welcome to the FMHY-SafeGuard wiki!
 
+* [Change log](https://github.com/kenhendricks00/FMHY-SafeGuard/releases)
 * [Privacy policy](https://github.com/kenhendricks00/FMHY-SafeGuard/wiki/Privacy-policy)
+* Install from:
+    * [Firefox Add-ons ↗︎](https://addons.mozilla.org/en-US/firefox/addon/fmhy-safeguard/)
+    * [Chrome Web Store ↗︎]()
+* [The toolbar icon](https://github.com/kenhendricks00/FMHY-SafeGuard/wiki/Toolbar-icon)
