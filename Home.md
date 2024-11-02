@@ -2,5 +2,5 @@
 * [Privacy policy](https://github.com/kenhendricks00/FMHY-SafeGuard/wiki/Privacy-policy)
 * Install from:
     * [Firefox Add-ons ↗︎](https://addons.mozilla.org/en-US/firefox/addon/fmhy-safeguard/)
-    * [Chrome Web Store ↗︎]()
+    * [Chrome Web Store ↗︎](https://chromewebstore.google.com/detail/fmhy-safeguard/ihcppnlmkfeclmehgdhjkglkbmiemnmp)
 * [The toolbar icon](https://github.com/kenhendricks00/FMHY-SafeGuard/wiki/Toolbar-icon)
