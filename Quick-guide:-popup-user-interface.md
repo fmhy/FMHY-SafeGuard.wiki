@@ -6,7 +6,7 @@
 **This is the name of our extension: FMHY SafeGuard**
 
 ## 2. Icon
-### **The status of the site**
+### **The status of the site:**
 * ⚫ **Not currently in the wiki, either removed or never there to begin with.**
 * ⭐ **Recommended by [FMHY](https://fmhy.net/).**
 * 🟢 **Useful sites and apps.**
