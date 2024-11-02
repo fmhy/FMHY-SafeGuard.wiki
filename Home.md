@@ -8,3 +8,4 @@
 * Sources:
     * [FMHY Filterlist](https://github.com/fmhy/FMHYFilterlist)
     * [FMHY Bookmarks](https://github.com/fmhy/bookmarks)
+    * [FMHY API](https://api.fmhy.net/single-page)
