@@ -23,7 +23,7 @@
 Not currently in the wiki, either removed or never there to begin with.
 
 # Starred
-Recommended by [FMHY](https://www.fmhy.net)
+Recommended by [FMHY](https://fmhy.net/)
 
 # Safe
 Useful sites and apps.
