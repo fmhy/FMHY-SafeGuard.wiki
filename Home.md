@@ -4,3 +4,4 @@
     * [Firefox Add-ons ↗︎](https://addons.mozilla.org/en-US/firefox/addon/fmhy-safeguard/)
     * [Chrome Web Store ↗︎](https://chromewebstore.google.com/detail/fmhy-safeguard/ihcppnlmkfeclmehgdhjkglkbmiemnmp)
 * [The toolbar icon](https://github.com/kenhendricks00/FMHY-SafeGuard/wiki/Toolbar-icon)
+* [The popup user interface](https://github.com/kenhendricks00/FMHY-SafeGuard/wiki/Quick-guide:-popup-user-interface)
